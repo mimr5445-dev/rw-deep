@@ -1,0 +1,149 @@
+{
+  "format": "rakan.film",
+  "version": 2,
+  "title": "رحلة في الرمال",
+  "fps": 24,
+  "aspect": "scope",
+  "shots": [
+    {
+      "id": "s01",
+      "title": "عبور الكثبان",
+      "stage": "dunes",
+      "duration": 6,
+      "camera": "drift",
+      "lens": 35,
+      "actor": "traveler",
+      "size": 0.46,
+      "marks": [
+        {
+          "t": 0,
+          "x": 0.5,
+          "y": 0.89
+        },
+        {
+          "t": 2.04,
+          "x": 0.61,
+          "y": 0.88
+        },
+        {
+          "t": 4.08,
+          "x": 0.72,
+          "y": 0.89
+        },
+        {
+          "t": 6,
+          "x": 0.82,
+          "y": 0.9
+        }
+      ],
+      "sound": "wind",
+      "volume": 0.45,
+      "caption": ""
+    },
+    {
+      "id": "s02",
+      "title": "شارع مهجور",
+      "stage": "city",
+      "duration": 6,
+      "camera": "handheld",
+      "lens": 24,
+      "actor": "traveler",
+      "size": 0.46,
+      "marks": [
+        {
+          "t": 0,
+          "x": 0.78,
+          "y": 0.87
+        },
+        {
+          "t": 2.4,
+          "x": 0.67,
+          "y": 0.875
+        },
+        {
+          "t": 4.32,
+          "x": 0.55,
+          "y": 0.87
+        },
+        {
+          "t": 6,
+          "x": 0.46,
+          "y": 0.87
+        }
+      ],
+      "sound": "drums",
+      "volume": 0.45,
+      "caption": ""
+    },
+    {
+      "id": "s03",
+      "title": "واحة الفجر",
+      "stage": "oasis",
+      "duration": 7,
+      "camera": "orbit",
+      "lens": 50,
+      "actor": "woman",
+      "size": 0.42,
+      "marks": [
+        {
+          "t": 0,
+          "x": 0.36,
+          "y": 0.88
+        },
+        {
+          "t": 2.38,
+          "x": 0.47,
+          "y": 0.87
+        },
+        {
+          "t": 4.76,
+          "x": 0.58,
+          "y": 0.88
+        },
+        {
+          "t": 7,
+          "x": 0.68,
+          "y": 0.89
+        }
+      ],
+      "sound": "score",
+      "volume": 0.45,
+      "caption": ""
+    },
+    {
+      "id": "s04",
+      "title": "تحت النجوم",
+      "stage": "night",
+      "duration": 6,
+      "camera": "crane",
+      "lens": 50,
+      "actor": "traveler",
+      "size": 0.46,
+      "marks": [
+        {
+          "t": 0,
+          "x": 0.4,
+          "y": 0.85
+        },
+        {
+          "t": 2.04,
+          "x": 0.51,
+          "y": 0.84
+        },
+        {
+          "t": 4.08,
+          "x": 0.62,
+          "y": 0.85
+        },
+        {
+          "t": 6,
+          "x": 0.72,
+          "y": 0.86
+        }
+      ],
+      "sound": "epic",
+      "volume": 0.45,
+      "caption": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "rakan.motion",
+  "version": 1,
+  "title": "مسرح الأداء — البداية",
+  "actor": "atlas",
+  "set": "studio",
+  "view": "director",
+  "travel": false,
+  "sound": "steps",
+  "soundVolume": 0.68,
+  "lighting": "softbox",
+  "look": "neutral",
+  "props": [
+    {
+      "id": "prop-ringlight-a",
+      "prop": "ringlight",
+      "x": -3.55,
+      "y": 0,
+      "z": -1.7,
+      "rotation": 0,
+      "scale": 1.1
+    },
+    {
+      "id": "prop-crate-a",
+      "prop": "crate",
+      "x": 2.65,
+      "y": 0,
+      "z": -1.4,
+      "rotation": 0.3,
+      "scale": 0.8
+    }
+  ],
+  "segments": [
+    {
+      "id": "take-1",
+      "motion": "walk",
+      "duration": 4,
+      "speed": 1,
+      "view": "director",
+      "lens": 35,
+      "cameraMove": "dollyIn"
+    },
+    {
+      "id": "take-2",
+      "motion": "run",
+      "duration": 3,
+      "speed": 1,
+      "view": "low",
+      "lens": 24,
+      "cameraMove": "follow"
+    },
+    {
+      "id": "take-3",
+      "motion": "wave",
+      "duration": 3,
+      "speed": 1,
+      "view": "overShoulder",
+      "lens": 85,
+      "cameraMove": "orbitLeft"
+    },
+    {
+      "id": "take-4",
+      "motion": "dance",
+      "duration": 5,
+      "speed": 1,
+      "view": "orbit",
+      "lens": 50,
+      "cameraMove": "orbitRight"
+    }
+  ]
+}

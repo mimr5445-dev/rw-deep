@@ -1,0 +1,299 @@
+{
+  "format": "rakan.motion.catalog",
+  "version": 1,
+  "characters": {
+    "atlas": {
+      "name": "أطلس",
+      "en": "ATLAS",
+      "role": "الهيكل الأساسي",
+      "file": "/motion/atlas.glb",
+      "color": "#dca068",
+      "trim": "#bdf2e4",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": null,
+      "desc": "روبوت مؤدٍ بـ43 مفصلًا و14 مقطع أداء فعليًا."
+    },
+    "nova": {
+      "name": "نوفا",
+      "en": "NOVA",
+      "role": "تلوين لؤلؤي · هيكل أطلس",
+      "file": "/motion/atlas.glb",
+      "color": "#86c8bd",
+      "trim": "#e8ffff",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": "atlas",
+      "desc": "هيكل أطلس نفسه بطلاء لؤلؤي ونعناعي."
+    },
+    "ember": {
+      "name": "جمر",
+      "en": "EMBER",
+      "role": "تلوين نحاسي · هيكل أطلس",
+      "file": "/motion/atlas.glb",
+      "color": "#bf5d4c",
+      "trim": "#ffd28a",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": "atlas",
+      "desc": "هيكل أطلس بطلاء نحاسي أحمر ولمعات ذهبية."
+    },
+    "jade": {
+      "name": "يشم",
+      "en": "JADE",
+      "role": "تلوين أخضر · هيكل أطلس",
+      "file": "/motion/atlas.glb",
+      "color": "#548d75",
+      "trim": "#d0e49a",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": "atlas",
+      "desc": "هيكل أطلس بطلاء أخضر معدني."
+    },
+    "onyx": {
+      "name": "أونيكس",
+      "en": "ONYX",
+      "role": "تلوين داكن · هيكل أطلس",
+      "file": "/motion/atlas.glb",
+      "color": "#444b61",
+      "trim": "#b8bfff",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": "atlas",
+      "desc": "هيكل أطلس بطلاء داكن وحواف بنفسجية."
+    },
+    "sun": {
+      "name": "شموس",
+      "en": "SOL",
+      "role": "تلوين شمسي · هيكل أطلس",
+      "file": "/motion/atlas.glb",
+      "color": "#d8ba62",
+      "trim": "#fff0be",
+      "bones": 43,
+      "rig": "robot",
+      "variantOf": "atlas",
+      "desc": "هيكل أطلس بطلاء عنبري ذهبي."
+    },
+    "salim": {
+      "name": "سليم",
+      "en": "SALIM",
+      "role": "نموذج بشري · دورة مشي",
+      "file": "/motion/human.glb",
+      "color": "#bfc9d8",
+      "trim": "#f5d1a3",
+      "bones": 19,
+      "rig": "human",
+      "variantOf": null,
+      "desc": "نموذج Cesium Man البشري. مقطع مشي فعلي؛ راجع الترخيص."
+    }
+  },
+  "clips": {
+    "walk": {
+      "name": "مشي",
+      "en": "WALK",
+      "clip": "Walking",
+      "seconds": 4,
+      "group": "تنقّل",
+      "icon": "walk",
+      "color": "#9eacf7",
+      "loop": true,
+      "speed": 0.7
+    },
+    "run": {
+      "name": "ركض",
+      "en": "RUN",
+      "clip": "Running",
+      "seconds": 3,
+      "group": "تنقّل",
+      "icon": "run",
+      "color": "#b99be7",
+      "loop": true,
+      "speed": 1.5
+    },
+    "wave": {
+      "name": "تلويح",
+      "en": "WAVE",
+      "clip": "Wave",
+      "seconds": 3,
+      "group": "تعبير",
+      "icon": "hand",
+      "color": "#8bcdb4",
+      "loop": false,
+      "speed": 0
+    },
+    "jump": {
+      "name": "قفز",
+      "en": "JUMP",
+      "clip": "Jump",
+      "seconds": 2.5,
+      "group": "أداء",
+      "icon": "jump",
+      "color": "#e5b78d",
+      "loop": false,
+      "speed": 0
+    },
+    "dance": {
+      "name": "رقص",
+      "en": "DANCE",
+      "clip": "Dance",
+      "seconds": 5,
+      "group": "أداء",
+      "icon": "dance",
+      "color": "#d79abc",
+      "loop": true,
+      "speed": 0
+    },
+    "idle": {
+      "name": "وقوف",
+      "en": "IDLE",
+      "clip": "Idle",
+      "seconds": 3,
+      "group": "تنقّل",
+      "icon": "stand",
+      "color": "#a3b6c1",
+      "loop": true,
+      "speed": 0
+    },
+    "sit": {
+      "name": "جلوس",
+      "en": "SIT",
+      "clip": "Sitting",
+      "seconds": 2.5,
+      "group": "أداء",
+      "icon": "sit",
+      "color": "#c4c2a4",
+      "loop": false,
+      "speed": 0
+    },
+    "yes": {
+      "name": "إيماءة نعم",
+      "en": "YES",
+      "clip": "Yes",
+      "seconds": 2,
+      "group": "تعبير",
+      "icon": "nod",
+      "color": "#a2c1dd",
+      "loop": false,
+      "speed": 0
+    },
+    "punch": {
+      "name": "لكمة تمثيلية",
+      "en": "PUNCH",
+      "clip": "Punch",
+      "seconds": 2,
+      "group": "أداء",
+      "icon": "punch",
+      "color": "#d99e8c",
+      "loop": false,
+      "speed": 0
+    },
+    "thumbs": {
+      "name": "إعجاب",
+      "en": "THUMBS UP",
+      "clip": "ThumbsUp",
+      "seconds": 2,
+      "group": "تعبير",
+      "icon": "thumb",
+      "color": "#acd3a4",
+      "loop": false,
+      "speed": 0
+    },
+    "no": {
+      "name": "إيماءة لا",
+      "en": "NO",
+      "clip": "No",
+      "seconds": 2,
+      "group": "تعبير",
+      "icon": "nod",
+      "color": "#b6accc",
+      "loop": false,
+      "speed": 0
+    },
+    "stand": {
+      "name": "نهوض",
+      "en": "STAND UP",
+      "clip": "Standing",
+      "seconds": 2.5,
+      "group": "أداء",
+      "icon": "stand",
+      "color": "#bbc58e",
+      "loop": false,
+      "speed": 0
+    },
+    "leap": {
+      "name": "قفز أثناء المشي",
+      "en": "WALK & JUMP",
+      "clip": "WalkJump",
+      "seconds": 3,
+      "group": "تنقّل",
+      "icon": "jump",
+      "color": "#9dc7d0",
+      "loop": true,
+      "speed": 0.6
+    },
+    "fall": {
+      "name": "سقوط تمثيلي",
+      "en": "FALL",
+      "clip": "Death",
+      "seconds": 2.5,
+      "group": "أداء",
+      "icon": "fall",
+      "color": "#c5aaa5",
+      "loop": false,
+      "speed": 0
+    }
+  },
+  "sets": {
+    "studio": {
+      "name": "البلاتوه",
+      "en": "STUDIO 01",
+      "desc": "منصة حلقية وإضاءة استوديو ناعمة."
+    },
+    "gallery": {
+      "name": "الممر المعماري",
+      "en": "THE GALLERY",
+      "desc": "أقواس حجرية وممر تصوير عميق."
+    },
+    "desert": {
+      "name": "الأرض المفتوحة",
+      "en": "OPEN GROUND",
+      "desc": "تضاريس صخرية ممتدة وأرض ترابية."
+    },
+    "temple": {
+      "name": "الرواق القديم",
+      "en": "ANCIENT HALL",
+      "desc": "قاعة بأعمدة رومانية ومذبح حجري."
+    },
+    "foundry": {
+      "name": "المسبك",
+      "en": "THE FOUNDRY",
+      "desc": "عنابر صناعية وأنابيب وشبكة ضوء عنبري."
+    },
+    "garden": {
+      "name": "الحديقة المنوّرة",
+      "en": "LANTERN GARDEN",
+      "desc": "أحواض نبات ومظلات أشجار وفوانيس."
+    },
+    "city": {
+      "name": "الميدان الحجري",
+      "en": "STONE PLAZA",
+      "desc": "صف أعمدة ومدرج وبركة انعكاس."
+    }
+  },
+  "views": {
+    "director": "كاميرا المخرج",
+    "front": "أمامية",
+    "side": "جانبية",
+    "back": "خلفية",
+    "orbit": "دوران سينمائي",
+    "wide": "تأسيسية عريضة",
+    "close": "قريبة",
+    "low": "منخفضة",
+    "high": "مرتفعة",
+    "overShoulder": "فوق الكتف",
+    "profile": "جانبية محورية",
+    "crane": "رافعة علوية",
+    "dutch": "زاوية مائلة",
+    "follow": "متابعة الشخصية"
+  }
+}
